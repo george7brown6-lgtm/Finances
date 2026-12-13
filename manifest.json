@@ -1,24 +1,22 @@
 {
-  "id": "./",
   "name": "WealthQuest",
   "short_name": "WealthQuest",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/Finances/",
+  "start_url": "/Finances/",
+  "scope": "/Finances/",
   "display": "standalone",
-  "background_color": "#0b1014",
-  "theme_color": "#10171c",
+  "background_color": "#101719",
+  "theme_color": "#101719",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "./icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     }
   ]
 }
